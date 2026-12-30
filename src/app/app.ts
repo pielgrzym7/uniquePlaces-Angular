@@ -1,8 +1,6 @@
 import { Component, signal } from '@angular/core';
 import { Place } from './places/place';
 import { DecimalPipe } from '@angular/common'; // чтобы выводилось 5.0
-// import { NgOptimizedImage } from '@angular/common';
-
 @Component({
   imports: [DecimalPipe],
   selector: 'app-root',
@@ -10,7 +8,7 @@ import { DecimalPipe } from '@angular/common'; // чтобы выводилос�
   templateUrl: './app.html',
 })
 export class App {
-  // public places: Place[] = []; // пустой массив
+  // public places: Place[] = [];
   public places: Place[] = [
     {
       id: 1,
@@ -103,21 +101,6 @@ export class App {
       expanded: false, // начальное состояние
     },
   ];
-
-  // // id раскрытых карточек — Set даёт независимое раскрытие
-  // protected expandedIds = signal<Set<number>>(new Set());
-  //
-  // protected toggleExpanded(id: number): void {
-  //   this.expandedIds.update((ids) => {
-  //     const next = new Set(ids);
-  //     if (next.has(id)) {
-  //       next.delete(id);
-  //     } else {
-  //       next.add(id);
-  //     }
-  //     return next;
-  //   });
-  // }
 
   toggleExpanded(place: Place): void {
     place.expanded = !place.expanded;

@@ -66,7 +66,7 @@
               <div class="unique-places__content-block-rating-price">
                 <div class="unique-places__content-block-rating-star"><img src="images/small-star.png" alt="Фото места">
                   <div class="unique-places__content-block-rating-number"> {{ place.rating |  number:'1.1' }}</div>
-                  <!---|  number:'1.1'  - чтобы выводилось 5.0, а не просто 5. Т.е. мин. 1 цифра в целой части и 1 цифра после запятой. -->
+                  <!--- |number:'1.1'  - чтобы выводилось 5.0, а не просто 5. Т.е. мин. 1 цифра в целой части и 1 цифра после запятой. -->
                 </div>
                 <div class="unique-places__content-block-price"> {{ place.priceCategory }}</div>
               </div>
@@ -92,7 +92,6 @@
               </button>
             </div>
           </div>
-
         } @empty {
           <div class="unique-places__empty">
             <p class=""> Места пока не описаны.</p>
