@@ -1,1 +1,29 @@
-/* You can add global styles to this file, and also import other style files */
+/* global styles*/
+* {
+  margin: 0;
+  padding: 0;
+}
+
+@font-face {
+  font-family: OnestRegular;
+  src: url("../public/fonts/Onest-Regular.ttf");
+}
+
+@font-face {
+  font-family: OnestBold;
+  src: url("../public/fonts/Onest-Bold.ttf");
+}
+
+@font-face {
+  font-family: OnestSemiBold;
+  src: url("../public/fonts/Onest-SemiBold.ttf");
+}
+
+@font-face {
+  font-family: PlayfairDisplayMedium;
+  src: url("../public/fonts/PlayfairDisplay-Medium.ttf");
+}
+
+body {
+  font-family: OnestRegular, sans-serif;
+}

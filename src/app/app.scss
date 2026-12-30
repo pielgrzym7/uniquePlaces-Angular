@@ -1,0 +1,411 @@
+.unique-places {
+
+  &__header {
+    background-color: #FEFCFC;
+    border-bottom: 1px solid #E5E5E5;
+  }
+
+  &__container-header {
+    padding: 20px 120px 19px 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    //padding: 20px 120px;
+  }
+
+  &__header-logo img, &__footer-logo img {
+    width: 190px;
+  }
+
+  &__header-menu {
+    display: flex;
+    gap: 32px;
+    font-family: 'Onest', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.2;
+    text-align: center;
+    color: #404141;
+  }
+
+  &__header-user-block {
+    display: flex;
+    font-family: 'Onest', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.2;
+    color: #222727;
+    flex-grow: 0;
+    align-items: center;
+  }
+
+  &__header-user-info {
+    margin-right: 8px;
+  }
+
+  &__header-user-name {
+    margin-right: 24px;
+  }
+
+  &__header-icons {
+    display: flex;
+    cursor: pointer;
+  }
+
+  &__header-icon-search {
+    margin-right: 24px;
+  }
+
+  &__header-icon-out {
+    margin-right: 8px;
+  }
+
+  &__header-button-logout {
+    align-self: center;
+  }
+
+  &__header-button-logout button {
+    background: none;
+    border: 0;
+    font-family: 'Onest', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.2;
+    color: #404141;
+
+  }
+
+  /*блок: главное фото*/
+  &__main-photo {
+    background-image: url('../../public/images/main.png');
+    height: 100%;
+    width: 100%;
+    min-height: 450px;
+    min-width: 1440px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  &__main-photo-info {
+    position: absolute;
+    width: 630px;
+    left: 120px;
+    top: 140px;
+    font-family: 'PlayfairDisplayMedium', sans-serif;
+    font-size: 45px;
+    line-height: 1.1;
+    color: #404141;
+  }
+
+  &__main-photo-line {
+    position: absolute;
+    width: 221px;
+    height: 2px;
+    left: 120px;
+    top: 270px;
+    background: linear-gradient(90deg, #EACB7E 62.02%, rgba(234, 203, 126, 0) 100%);
+    border-radius: 100px;
+    margin-right: 7px;
+    display: flex;
+    flex-direction: row-reverse;
+  }
+
+  &__main-photo-star {
+    top: 259px;
+    position: absolute;
+    left: 348px;
+  }
+
+  &__main-photo-star img {
+    height: 25px;
+    width: 25px;
+  }
+
+  &__main-photo-info-second {
+    position: absolute;
+    width: 544px;
+    height: 60px;
+    left: 120px;
+    top: 289px;
+    font-family: OnestRegular, sans-serif;
+    font-weight: 400;
+    font-size: 25px;
+    line-height: 1.2;
+    color: #222727;
+  }
+
+  &__main-photo-mark {
+    position: absolute;
+    left: 120px;
+    top: 387px;
+  }
+
+  &__main-photo-mark img {
+    width: 168px;
+  }
+
+  /*блоки*/
+  &__content {
+    background-image: url('../../public/images/bg-pattern.png');
+    height: 100%;
+    width: 100%;
+    //min-height: 100vh;
+    //min-width: 100vw;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  &__content-container {
+    padding: 135px 120px 30px 120px;
+    min-height: 50vh;
+  }
+
+  &__content-blocks {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    //gap: 32px 24px;
+    row-gap: 25px;
+    align-items: start; //при раскрытии блока только он один растягивается, а не все блоки вместе
+  }
+
+  &__content-block {
+    width: 383px;
+    min-height: 542px;
+    height: auto;
+    //max-height: none;
+    border: 1px solid #e0e0e0;
+    border-radius: 16px;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; // чтобы картинка не вылезала за скругления
+  }
+
+
+  &__content-block-image {
+    height: 212px;
+    flex: 0 0 212px;
+  }
+
+  &__content-block-image img {
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+
+  &__content-block-info {
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    min-height: 0;
+  }
+
+  &__content-block-title {
+    font-family: 'OnestBold', sans-serif;
+    font-size: 18px;
+    line-height: 1.2;
+    color: #404141;
+    flex-grow: 0;
+    margin-bottom: 16px;
+  }
+
+  &__content-block-category {
+    font-family: 'OnestSemiBold', sans-serif;
+    font-size: 14px;
+    line-height: 1.2;
+    color: #BB863F;
+    margin-bottom: 6px;
+  }
+
+  &__content-block-location {
+    font-family: 'OnestRegular', sans-serif;
+    font-size: 14px;
+    line-height: 1.2;
+    color: #A6A5A6;
+    flex-grow: 0;
+    margin-bottom: 12px;
+  }
+
+  &__content-block-rating-price {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+  }
+
+  &__content-block-rating-star {
+    display: flex;
+    align-items: center;
+  }
+
+  &__content-block-rating-star img {
+    width: 15px;
+    height: 15px;
+    margin-right: 8px;
+  }
+
+  &__content-block-rating-number {
+    font-family: 'OnestRegular', sans-serif;
+    font-size: 14px;
+    line-height: 1.2;
+    color: #222727;
+  }
+
+  &__content-block-price {
+    font-family: 'OnestSemiBold', sans-serif;
+    font-size: 14px;
+    line-height: 1.2;
+    color: #BB863F;
+  }
+
+  &__content-block-tags {
+    display: flex;
+    gap: 8px;
+  }
+
+  &__content-block-tags p, &__content-block-hide-tags p {
+    font-family: 'OnestRegular', sans-serif;
+    font-size: 14px;
+    line-height: 1.2;
+    color: #404141;
+    padding: 5px 10px;
+    background: #F2F2F2;
+    border-radius: 1000px;
+  }
+
+  &__content-block-tags {
+    margin-bottom: 8px;
+  }
+
+  &__content-block-hide-tags {
+    margin-bottom: 12px;
+    display: flex;
+    gap: 8px;
+  }
+
+  &__content-block-hide-tags {
+    //display: none;
+  }
+
+  &__content-block-short-desc {
+    //width: 352px;
+    font-family: 'OnestRegular', sans-serif;
+    font-size: 14px;
+    line-height: 1.2;
+    color: #222727;
+    margin-bottom: 16px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3; // сколько строк показывать, а затем скрывать под ...
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+
+    &.expanded {
+      display: block;
+      -webkit-line-clamp: unset;
+      overflow: visible;
+    }
+  }
+
+  &__content-block-short-desc.expanded {
+    max-height: none; // снятие лимита на строочки, и текст раскрывается полностью
+    overflow: visible;
+  }
+
+  .more-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    align-self: flex-start; // чтобы не растягивалась на всю ширину
+    margin-top: auto; // прижимаем к низу
+    font-family: 'OnestBold', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1.2;
+    color: #794A0B;
+    cursor: pointer;
+    display: flex;
+    align-items: flex-end;
+    border-bottom: 1px solid #794A0B;
+  }
+
+  // кнопка прибита к низу
+  &__content-block-info .more-btn,
+  &__content-block-info button {
+    margin-top: auto;
+  }
+
+  &__footer {
+    background-color: #F4F0E9;
+  }
+
+  &__container-footer {
+    padding: 30px 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__footer-logo-rights {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  &__footer-rights {
+    font-family: 'OnestRegular', sans-serif;
+    font-size: 14px;
+    line-height: 1.2;
+    color: #222727;
+  }
+
+  &__footer-social-networks {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+  }
+
+  &__footer-link a {
+    text-decoration: none;
+    font-family: 'OnestRegular', sans-serif;
+    font-size: 16px;
+    line-height: 1.2;
+    color: #BB863F;
+    border-bottom: 1px solid #BB863F;
+  }
+
+  &__empty {
+    display: flex;
+    margin: 0 auto;
+    font-size: 30px;
+    font-family: 'OnestBold', sans-serif;
+    font-weight: 700;
+    color: #404141;
+    border: 5px solid #BB863F;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
